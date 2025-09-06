@@ -1,0 +1,69 @@
+<title>Kirish sahifasi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .login-container {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px;
+      width: 350px;
+      text-align: center;
+    }
+    .login-container h2 {
+      color: #00184d;
+      margin-bottom: 20px;
+    }
+    .role-select {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .role-select button {
+      width: 48%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      background: #f1f1f1;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .login-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .login-container button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background: #ff6b6b;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .extra {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+
+
+
+
+
+
+
+
+
+
